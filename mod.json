@@ -3,9 +3,9 @@
     "gd": {
         "android": "2.2091"
     },
-    "id": "navemod.nave_precisa",
-    "name": "Nave Precisa",
+    "id": "Savxy.buffership",
+    "name": "BufferShip",
     "version": "v1.0.0",
-    "developer": "NaveMod",
+    "developer": "Savxy",
     "description": "Activa Click Between Steps solo cuando vas en nave."
 }

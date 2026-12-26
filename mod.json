@@ -1,0 +1,11 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "navemod.nave_precisa",
+    "name": "Nave Precisa",
+    "version": "v1.0.0",
+    "developer": "NaveMod",
+    "description": "Activa Click Between Steps solo cuando vas en nave."
+}
